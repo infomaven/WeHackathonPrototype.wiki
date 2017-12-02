@@ -1,4 +1,4 @@
-# Welcome to the Mobile Donation Wiki!
+# Welcome to the Mobile Milk Donation Wiki!
 
 Our team is developing a mobile app that will be used by donors who want to donate breast milk to help nourish babies who were born prematurely. 
 
